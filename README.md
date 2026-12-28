@@ -176,7 +176,6 @@ The repository has been checked for:
 - ✅ leakage-aware patient-level split,
 - ✅ no `patient_id` leakage into model features,
 - ✅ no hard-coded Kaggle dataset slug,
-- ✅ English-only notebook and documentation,
 - ✅ clean GitHub-ready repository layout.
 
 ---
